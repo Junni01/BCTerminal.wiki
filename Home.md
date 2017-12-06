@@ -34,7 +34,7 @@ The workers view fetches the available jobs from the database and displays them 
 
 ### Admin view:
 ![](https://github.com/Junni01/BCTerminal/blob/master/img/AdminView.PNG?raw=true)
-Using the admin view the user can check how much time has been spent on different projects. This part is for the projects managers, the projects consist of the jobs that the workers complete. The total amount of time spent on a project is displayed on the upper table. The lower table shows the jobs and the admin can add and delete jobs and link them to different projects.    
+Using the admin view the user can check how much time has been spent on different projects. This part is for the projects managers, the projects consist of the jobs that the workers complete. The total amount of time spent on a project is displayed on the table.
 
 
 
